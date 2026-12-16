@@ -1,4 +1,4 @@
-# devops-capstone-project
+# DevOps Capstone Project
 
 [![Build Status](https://github.com/neylashakiraaa/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)](https://github.com/neylashakiraaa/devops-capstone-project/actions/workflows/ci-build.yaml)
 
